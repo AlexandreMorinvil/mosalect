@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Personal Multilingual Reading Log",
+  "description": "A private, single-user multilingual reading log with automated book metadata lookup, local cover storage, and full Unicode and RTL script support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
